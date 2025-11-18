@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flexup"
-version = "0.1.0"
+version = "0.2.0"
 description = "A flexible file upload server with Flask and predefined upload destinations"
 readme = "README.md"
 authors = [
